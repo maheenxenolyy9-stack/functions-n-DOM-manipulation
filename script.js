@@ -320,3 +320,8 @@ profilePic.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8SC7STo
 
 //14. Change the text color of all elements with class "highlight" to orange. (Hint: You’ll
 //need querySelectorAll for multiple)
+const highlights = document.querySelectorAll(".highlight");
+
+highlights.forEach(function(element) {
+  element.style.color = "orange";
+});
