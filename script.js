@@ -325,3 +325,61 @@ const highlights = document.querySelectorAll(".highlight");
 highlights.forEach(function(element) {
   element.style.color = "orange";
 });
+
+// 15. Select a checkbox with id "agree" and check whether it is checked or not, then display
+// "Agreed" or "Not Agreed" in a paragraph.
+const agree = document.querySelector("#agree");
+const message = document.querySelector("#message");
+
+agree.addEventListener("click", function() {
+    if (agree.checked) {
+        message.innerHTML = "Agreed";
+    } else {
+        message.innerHTML = "Not Agreed";
+    }
+});
+
+// 16. Get the selected value from a dropdown (select element) with id "options" and display
+// it in "selectedValue" span.
+const options = document.querySelector("#options");
+const selectedValue = document.querySelector("#selectedValue");
+
+options.addEventListener("change", function() {
+    selectedValue.textContent = options.value;
+});
+
+// 17. When a button is clicked, show the current date and time inside a paragraph with id
+// "dateTime".
+const showBtn = document.querySelector("#showBtn");
+const dateTime = document.querySelector("#dateTime");
+
+showBtn.addEventListener("click", function() {
+    dateTime.textContent = new Date();
+});
+//18.Select a paragraph with id "togglePara" and hide it (set display: none).
+const togglePara = document.querySelector("#togglePara");
+
+togglePara.style.display = "none";
+
+// 19. Get a user’s age from an input with id "age" and display "Eligible" if age >= 18,
+// else "Not Eligible" in a span.
+const userAge = document.querySelector("#userAge");
+const checkBtn = document.querySelector("#checkBtn");
+const status = document.querySelector("#status");
+
+checkBtn.addEventListener("click", function() {
+
+    if (Number(userAge.value) >= 18) {
+        status.textContent = "Eligible";
+    } else {
+        status.textContent = "Not Eligible";
+    }
+
+});
+//20. When a button is clicked, clear the value of an input with id "searchBox".
+const searchBox = document.querySelector("#searchBox");
+const clearBtn = document.querySelector("#clearBtn");
+
+clearBtn.addEventListener("click", function() {
+    searchBox.value = "";
+});
