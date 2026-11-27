@@ -331,13 +331,13 @@ highlights.forEach(function(element) {
 const agree = document.querySelector("#agree");
 const agreementText = document.querySelector("#agreementText");
 
-agree.addEventListener("change", function() {
-    if (agree.checked) {
-        agreementText.textContent = "Agreed";
+agree.onclick = function() {
+    if (agree.checked === true) {
+        agreementText.innerHTML = "Agreed";
     } else {
-        agreementText.textContent = "Not Agreed";
+        agreementText.innerHTML = "Not Agreed";
     }
-});
+};
 
 // 16. Get the selected value from a dropdown (select element) with id "options" and display
 // it in "selectedValue" span.
