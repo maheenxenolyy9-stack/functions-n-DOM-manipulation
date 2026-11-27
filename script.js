@@ -329,7 +329,7 @@ highlights.forEach(function(element) {
 // 15. Select a checkbox with id "agree" and check whether it is checked or not, then display
 // "Agreed" or "Not Agreed" in a paragraph.
 const agree = document.querySelector("#agree");
-const messagePara = document.querySelector("#message");
+const messagePara = document.querySelector("#messagePara");
 
 agree.addEventListener("click", function() {
     if (agree.checked) {
