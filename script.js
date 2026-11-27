@@ -316,7 +316,7 @@ greetBtn.addEventListener("click", function() {
 //13. Select an image with id "profilePic" and change its src to another image URL.
 const profilePic = document.querySelector("#profilePic");
 profilePic.style.marginTop = "20px";
-profilePic.src = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR8SC7STosSXKPXooLNQfuPieGQiFy76J1EYvnrPR1lVA&s=10";
+profilePic.src = "new.jpg";
 
 //14. Change the text color of all elements with class "highlight" to orange. (Hint: You’ll
 //need querySelectorAll for multiple)
